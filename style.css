@@ -167,3 +167,15 @@ footer {
         padding: 55px 6%;
     }
 }
+html { scroll-behavior: smooth; }
+
+#projects article { transition: transform 0.2s, box-shadow 0.2s; }
+#projects article:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+#projects article img { cursor: zoom-in; }
+
+dialog { border: none; padding: 0; max-width: 95vw; }
+dialog img { display: block; max-width: 95vw; max-height: 90vh; cursor: zoom-out; }
+dialog::backdrop { background: rgba(0, 0, 0, 0.8); }
