@@ -83,3 +83,21 @@ document.querySelectorAll('nav ul a').forEach(link => {
     skills.textContent = "";
     names.forEach(n => add("span", skills, n.trim(), "chip"));
 })();
+
+(() => {
+    addEventListener("pointermove", e => {
+        document.body.style.setProperty("--x", e.clientX + "px");
+        document.body.style.setProperty("--y", e.clientY + "px");
+    });
+
+    document.querySelectorAll(".project-card").forEach(card => {
+        card.addEventListener("pointermove", e => {
+            const r = card.getBoundingClientRect();
+            const x = (e.clientX - r.left) / r.width - 0.5;
+            const y = (e.clientY - r.top) / r.height - 0.5;
+            card.style.transform =
+                `perspective(700px) rotateY(${x * 10}deg) rotateX(${-y * 10}deg)`;
+        });
+        card.addEventListener("pointerleave", () => card.style.transform = "");
+    });
+})();
