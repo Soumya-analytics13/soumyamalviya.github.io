@@ -210,3 +210,13 @@ nav ul a:hover { color: #fbbf24; }
     border: 1px solid #2dd4bf; border-radius: 30px; transition: .2s;
 }
 .chip:hover { background: #2dd4bf; color: #0b1120; transform: translateY(-3px); }
+
+.project-card {
+    max-width: 420px; margin-top: 24px; overflow: hidden;
+    border: 1px solid #334155; border-radius: 16px;
+    background: #111c33; transition: .2s;
+}
+.project-card:hover { transform: translateY(-6px); border-color: #2dd4bf; }
+.project-card a { display: block; padding: 16px; color: inherit; text-decoration: none; }
+.project-card img { width: 100%; height: 200px; object-fit: cover; object-position: left top; border-radius: 10px; }
+.project-card span { color: #fbbf24; }
