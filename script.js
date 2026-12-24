@@ -50,3 +50,36 @@ document.querySelectorAll('nav ul a').forEach(link => {
     });
 
 });
+
+(() => {
+    const add = (tag, parent, text = "", cls = "") => {
+        const el = document.createElement(tag);
+        el.textContent = text;
+        el.className = cls;
+        parent.appendChild(el);
+        return el;
+    };
+
+    const bar = add("div", document.body, "", "progress");
+    const top = add("button", document.body, "↑", "to-top");
+    top.setAttribute("aria-label", "Back to top");
+    top.onclick = () => scrollTo({ top: 0, behavior: "smooth" });
+    addEventListener("scroll", () => {
+        const max = document.documentElement.scrollHeight - innerHeight;
+        bar.style.width = (max ? scrollY / max * 100 : 0) + "%";
+        top.style.display = scrollY > 400 ? "block" : "none";
+    });
+
+    const headline = document.querySelector(".hero h2");
+    const full = headline.textContent;
+    let i = 0;
+    const typing = setInterval(() => {
+        headline.textContent = full.slice(0, ++i);
+        if (i >= full.length) clearInterval(typing);
+    }, 45);
+
+    const skills = document.querySelector("#skills p");
+    const names = skills.textContent.split("|");
+    skills.textContent = "";
+    names.forEach(n => add("span", skills, n.trim(), "chip"));
+})();
