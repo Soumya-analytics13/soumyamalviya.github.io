@@ -198,3 +198,15 @@ nav ul a:hover { color: #fbbf24; }
 }
 #projects article:hover { transform: translateY(-5px); border-color: #2dd4bf !important; }
 #projects summary { cursor: pointer; color: #fbbf24; }
+
+.progress { position: fixed; top: 0; left: 0; height: 4px; width: 0; background: #fbbf24; z-index: 1000; }
+.to-top {
+    display: none; position: fixed; right: 24px; bottom: 24px;
+    width: 48px; height: 48px; border: 0; border-radius: 50%;
+    background: #2dd4bf; color: #0b1120; font-size: 22px; cursor: pointer;
+}
+.chip {
+    display: inline-block; margin: 6px; padding: 8px 18px;
+    border: 1px solid #2dd4bf; border-radius: 30px; transition: .2s;
+}
+.chip:hover { background: #2dd4bf; color: #0b1120; transform: translateY(-3px); }
