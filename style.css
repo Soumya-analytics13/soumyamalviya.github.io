@@ -183,3 +183,18 @@ html, body {
     height: auto !important;
     overflow-y: auto !important;
 }
+body { background: #0b1120; color: #cbd5e1; }
+.logo, section h2 { color: #2dd4bf; }
+.hero h1 { color: #f8fafc; }
+.hero > a {
+    display: inline-block; padding: 12px 24px; border-radius: 30px;
+    background: #fbbf24; color: #0b1120; text-decoration: none;
+}
+nav ul a:hover { color: #fbbf24; }
+
+#projects article {
+    max-width: 800px; background: #111c33;
+    transition: transform .2s, border-color .2s;
+}
+#projects article:hover { transform: translateY(-5px); border-color: #2dd4bf !important; }
+#projects summary { cursor: pointer; color: #fbbf24; }
