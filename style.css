@@ -53,3 +53,13 @@ footer { text-align: center; padding: 24px; }
 #projects .card img, #projects .soon { height: 170px; }
 #projects .card h3 { font-size: 1.1rem; }
 .card .view { color: #1d4ed8; font-weight: 600; }
+
+.hero { background: linear-gradient(#22d3ee12 1px, transparent 1px) 0 0 / 40px 40px, linear-gradient(90deg, #22d3ee12 1px, transparent 1px) 0 0 / 40px 40px, #060b18; }
+h1 span { color: #22d3ee; }
+.lab { min-width: 0; background: #0b1225; border: 1px solid #22d3ee66; border-radius: 16px; box-shadow: 0 0 50px #22d3ee33; overflow: hidden; }
+.bar { padding: 8px 14px; background: #131d38; color: #8fa3d1; font-family: Consolas, monospace; }
+#code { height: 70px; padding: 10px 14px; color: #5eead4; font: .9rem Consolas, monospace; white-space: pre-wrap; }
+#points { display: block; width: 100%; height: 300px; cursor: crosshair; }
+.steps { display: flex; flex-wrap: wrap; gap: 8px; padding: 12px; }
+.steps button { flex: 1; padding: 8px; border: 1px solid #22d3ee88; border-radius: 8px; background: none; color: #fff; font-family: Consolas, monospace; cursor: pointer; }
+.steps button.on, .steps button:hover { background: #22d3ee; color: #060b18; }
