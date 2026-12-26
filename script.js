@@ -71,3 +71,33 @@ canvas.onpointerleave = () => mouse = null;
 show(0);
 auto = setInterval(() => show((step + 1) % 4), 4000);
 frame();
+
+// Glowing data cursor (mouse only)
+if (matchMedia("(pointer: fine)").matches && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    const trail = Array.from({ length: 10 }, (_, i) => {
+        const dot = document.createElement("div");
+        dot.className = "glow";
+        dot.style.scale = 1 - i * 0.08;
+        dot.style.opacity = 0;
+        document.body.appendChild(dot);
+        return { dot, x: 0, y: 0 };
+    });
+    let px = 0, py = 0, seen = false;
+    addEventListener("pointermove", e => {
+        px = e.clientX;
+        py = e.clientY;
+        if (!seen) trail.forEach((t, i) => { t.x = px; t.y = py; t.dot.style.opacity = 1 - i * 0.09; });
+        seen = true;
+    });
+    (function follow() {
+        let x = px, y = py;
+        trail.forEach(t => {
+            t.x += (x - t.x) * 0.4;
+            t.y += (y - t.y) * 0.4;
+            t.dot.style.translate = `${t.x}px ${t.y}px`;
+            x = t.x;
+            y = t.y;
+        });
+        requestAnimationFrame(follow);
+    })();
+}
