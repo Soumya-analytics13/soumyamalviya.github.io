@@ -1,31 +1,34 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nestlé India Dashboard | Soumya Malviya</title>
-    <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nestle India Case Study | Soumya Malviya</title>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <main>
-        <section>
-            <a href="index.html#projects">← Back to projects</a>
-            <h2>Nestlé India Sales &amp; Operations Dashboard</h2>
-            <p>An interactive Excel dashboard with filters for region, month and category.</p>
-            <a href="dashboard.png"><img src="dashboard.png" alt="Full dashboard" style="max-width:100%"></a>
-
-            <h3>Key findings</h3>
-            <ul>
-                <li>132,922 total units sold</li>
-                <li>North region had the highest sales</li>
-                <li>November was the best month, with 14,169 units</li>
-                <li>Chocolate &amp; Confectionery was the largest category, at 38%</li>
-                <li>MAGGI 2-Minute Noodles was the top product</li>
-            </ul>
-
-            <h3>Tools</h3>
-            <p>Microsoft Excel: pivot charts and slicers</p>
-        </section>
-    </main>
+<main>
+  <section>
+    <a href="index.html#projects">← Back to projects</a>
+    <h2>Nestle India Sales &amp; Operations</h2>
+    <p><b>Business question:</b> How are sales performing, and where do delivery and stock problems occur?</p>
+    <h3 class="sub">How I approached it</h3>
+    <ul>
+      <li>Organised 500 sales records with product and location reference sheets</li>
+      <li>Summarised sales, orders, delivery and stock using Excel pivot tables</li>
+      <li>Built a dashboard with pivot charts and slicers</li>
+    </ul>
+    <h3 class="sub">Dashboard</h3>
+    <a href="dashboard.png"><img src="dashboard.png" alt="Full dashboard"></a>
+    <p>132,922 units sold · 8,170 orders · 4.07 average delivery days</p>
+    <h3 class="sub">Problems, insights and recommendations</h3>
+    <div class="grid">
+    <div class="card"><h3>1. Delivery delays: 153 of 500 records (30.6%) took 6–7 days</h3><p><b>Insight:</b> East has the highest delay rate (37.3%) and average time (4.42 days).</p><p><b>Recommended action:</b> Review East routes, carriers and warehouse dispatch times.</p></div>
+    <div class="card"><h3>2. Delays differ by sales channel</h3><p><b>Insight:</b> Wholesale has the highest delay rate (42.6%, 61 records).</p><p><b>Recommended action:</b> Set a dispatch target for wholesale orders and track it monthly.</p></div>
+    <div class="card"><h3>3. Delays differ by category</h3><p><b>Insight:</b> Dairy (36.6%) and Noodles (33.1%) are above the overall rate.</p><p><b>Recommended action:</b> Check stock planning and dispatch priority for these categories.</p></div>
+    <div class="card"><h3>4. Stock risk: 51 records (10.2%) show Low Stock</h3><p><b>Insight:</b> South has the highest low-stock rate (14.3%).</p><p><b>Recommended action:</b> Set reorder alerts, starting with South.</p></div>
+    </div>
+  </section>
+</main>
 </body>
 </html>
